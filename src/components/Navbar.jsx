@@ -49,7 +49,7 @@ const Navbar = () => {
               animate={{ opacity: 1 }}
               className="text-2xl font-bold bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent"
             >
-              YourName
+              Zehrosh Ahmed
             </motion.span>
           </Link>
 
